@@ -1,0 +1,7 @@
+{
+  "name": "LOGISTICS",
+  "description": "A professional work logging app for heavy machinery operators to track In/Out times, calculate hours, attach photos of work and challans, and generate PDF reports.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}

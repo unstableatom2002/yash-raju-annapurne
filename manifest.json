@@ -1,0 +1,17 @@
+{
+  "name": "KODAK Machinery Tracker",
+  "short_name": "KODAK",
+  "description": "Professional JCB & Tractor Work Logger",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#E21A1A",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' rx='100' fill='%23E21A1A'/%3E%3Cpath d='M148 100h100v140l100-140h120L340 256l128 156H348l-100-140v140H148V100z' fill='black'/%3E%3Ccircle cx='260' cy='215' r='45' fill='%23E21A1A'/%3E%3Cpath d='M260 185l10 17-20 0zM245 195l17 10-10 17zM250 225l0-20 17 10zM275 220l-17-10 10-17zM270 190l0 20-17-10z' fill='black'/%3E%3Ctext x='256' y='460' font-family='Inter, sans-serif' font-weight='900' font-size='85' text-anchor='middle' fill='black'%3EKODAK%3C/text%3E%3C/svg%3E",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
